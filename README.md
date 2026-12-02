@@ -31,18 +31,22 @@
 
 For employers, training providers and case managers: **[view specific commits, passing tests, APK evidence and realistic routes to income](WORK_EVIDENCE.md)**. This is documented AI-assisted technical work, **not a completed qualification or proof of paid customers**.
 
-## 🚀 Featured projects
+## Public projects — testers and contributors welcome
 
-| | What it solves | Available now |
+| Project | What it does | Get involved |
 | --- | --- | --- |
-| **📲 [Ventoy Fetch](https://github.com/damunozx123-debug/ventoy-fetch)** | Download and verify operating-system ISOs from an Android phone using Termux. | **Public Python source + setup** |
-| **📡 [Net Intel](https://github.com/damunozx123-debug/net-intel-app-v9)** | Consent-based, read-only connectivity diagnostic prototype; offline simulated customer demo and regression suite. | **[Public code](https://github.com/damunozx123-debug/net-intel-app-v9) · [Passing CI](https://github.com/damunozx123-debug/net-intel-app-v9/actions/runs/41731872787)**; no verified paying customers |
-| **🧮 [AI Cost Sensitivity Calculator](https://github.com/damunozx123-debug/ai-certainty-calculator)** | Explore hypothetical AI infrastructure costs without claiming measured savings. | **Public Streamlit source** |
-| **🚗 [Vehicle Forge X](https://github.com/damunozx123-debug/vehicle-forge-x)** | Android OBD diagnostic prototype and read-only simulator; manufacturer-specific coding not validated. | **[Public source](https://github.com/damunozx123-debug/vehicle-forge-x) · [Beta APK](https://github.com/damunozx123-debug/vehicle-forge-x/releases/tag/v0.3.0-beta.3)** (debug signed) |
-| **🎮 [GPU Efficiency Lab](https://github.com/damunozx123-debug/gpu-efficiency-lab-android)** | Android GPU scenario calculator; assumptions, not hardware benchmarks. | **[Public source](https://github.com/damunozx123-debug/gpu-efficiency-lab-android) · [Passing APK build](https://github.com/damunozx123-debug/gpu-efficiency-lab-android/actions/runs/41728525075)** (debug artifact) |
-| **🧩 [PatternX](https://github.com/damunozx123-debug/Patternx)** | Offline Android reference/knowledge app with locally controlled data. | **[Public source](https://github.com/damunozx123-debug/Patternx) · [Passing emulator screenshot](https://github.com/damunozx123-debug/Patternx/actions/runs/41729948322)** (debug prototype) |
+| [Ventoy Fetch](https://github.com/damunozx123-debug/ventoy-fetch) | MIT Python utility to download and verify recovery/OS ISOs from Android Termux or Linux. | [Try the setup](https://github.com/damunozx123-debug/ventoy-fetch#quick-start) · [Help test](https://github.com/damunozx123-debug/ventoy-fetch/issues/3) |
+| [Vehicle Forge X](https://github.com/damunozx123-debug/vehicle-forge-x) | MIT Android read-only OBD diagnostics and offline simulator. | [Beta APK](https://github.com/damunozx123-debug/vehicle-forge-x/releases/tag/v0.3.0-beta.3) · [Volunteer testing](https://github.com/damunozx123-debug/vehicle-forge-x/issues/20) |
+| [DAN Terminal](https://github.com/damunozx123-debug/dan-terminal) | Android terminal and device integration prototype; advanced features are on development branches. | [Build and usability review](https://github.com/damunozx123-debug/dan-terminal/issues/27) |
+| [AI Cost Sensitivity Calculator](https://github.com/damunozx123-debug/ai-certainty-calculator) | Offline hypothetical AI-spend scenarios, not a billing audit. | [Try the standalone HTML](https://github.com/damunozx123-debug/ai-certainty-calculator/blob/main/web/index.html) |
 
-[**Reproducible fixes, successful tests and limitations →**](WORK_EVIDENCE.md)
+**Want to help?** Pick one linked issue and report a reproducible result. A small test, documentation correction or independent code review is valuable. No ongoing commitment required; please do not include private identifiers or credentials in reports.
+
+### Private workbench
+
+DAN-OS (engineering orchestration), PocketScope/Net Intel (network diagnostics), GPU Efficiency Lab and PatternX are private development projects. Source access is not publicly available. Contact me about a specific collaboration; access and scope require separate review.
+
+[**Reproducible fixes, tests and limitations**](WORK_EVIDENCE.md)
 
 ## 💡 What I'm actually good at
 
