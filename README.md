@@ -4,7 +4,7 @@
 
 # 👋 G'day, I'm Daniel.
 
-### I turn frustrating tech problems into testable fixes.
+### Independent application developer · AI-assisted engineering · Security and networking research
 
 **Auckland, New Zealand 🇳🇿 · Linux · Android · Networking · Hardware · AI-assisted development**
 
@@ -24,7 +24,7 @@
 
 | 💼 **Hire a problem-solver** | 🔧 **Get a practical tech fix** | 🚀 **Explore a project** |
 | :--- | :--- | :--- |
-| Junior IT support, product support, technical QA and implementation. | Linux, Termux, Android and authorised connectivity troubleshooting. | Source, successful CI runs, captured screenshots, limitations and reproducible fixes. |
+| Application development, junior IT/security support, technical QA and implementation. | Linux, Termux, Android and authorised connectivity troubleshooting. | Source, successful CI runs, captured screenshots, limitations and reproducible fixes. |
 | [**Talk about a role**](mailto:danjosephmunoz@gmail.com?subject=IT%20job%20opportunity) | [**View scoped offers**](https://github.com/damunozx123-debug/ventoy-fetch/blob/master/WORK_WITH_ME.md) | [**See proof of work**](WORK_EVIDENCE.md) |
 
 ## 📎 Evidence first: projects you can inspect
@@ -48,13 +48,33 @@ DAN-OS (engineering orchestration), PocketScope/Net Intel (network diagnostics),
 
 [**Reproducible fixes, tests and limitations**](WORK_EVIDENCE.md)
 
+## Current application development — December 2026
+
+I am developing a local-first software ecosystem focused on practical network diagnostics, Android tools, evidence-led security assessment and AI-assisted engineering. I work with Kotlin/Jetpack Compose, Python, Linux, SQLite, GitHub Actions and local AI models.
+
+| Project | Current direction and stage |
+| --- | --- |
+| DAN-OS | Private development workbench for bounded model orchestration, persistent evidence memory, independent review, automated testing and engineering maintenance. Local supervisor/MCP in use; new capabilities are in review, not a production release. |
+| Net Intel / PocketScope | Private network diagnostics and Android/paired-agent evidence tools. Local measurements and development APK build evidence exist; current physical-device and release acceptance remains pending. |
+| Cold Circuit | Developing a commercial security and assurance workflow connecting diagnostics, authorised assessments, remediation and verification. Commercial launch and paid customer outcomes are not claimed. |
+| DAN Terminal / Vehicle Forge X / Ventoy Fetch | Android/Linux tooling and diagnostic utilities at different prototype/beta stages; see linked evidence and project limitations. |
+
+My focus now is consolidating existing applications, measuring reliability and delivery costs, validating real-device behaviour, and turning prototypes into repeatable customer-facing outcomes. I use AI as an engineering tool; I prioritise reproducible tests, independent review and transparent limitations.
+
+## Education and professional development
+
+- **Open Polytechnic — New Zealand Certificate in Information Technology (Level 5):** planned study period 21 December 2026–11 April 2027 (BIT501, BIT502, BIT503); study has not yet started and formal enrolment status is being confirmed.
+- **Cisco Networking Academy — Introduction to Cybersecurity:** ongoing learning; completion and certificate not claimed.
+- **Completed qualifications:** NCEA Levels 1–3; National Certificate in Fitness (Exercise Consultant), Level 3; National Certificate in Fitness (Personal Training Business Skills), Level 4.
+- Independent practical learning: Android development, Linux systems, networking, authorised security research, automated testing and model orchestration.
+
 ## 💡 What I'm actually good at
 
 `Problem discovery` → `Requirements` → `Prototype` → `Troubleshoot` → `Test failures` → `Explain results`
 
 I like the odd jobs: configuring Linux on unconventional hardware, making Android tools more useful, testing a network issue without jumping to conclusions, or turning a vague idea into a concrete experiment.
 
-**I'm still developing my independent coding skills.** I use AI tools to help write and refine code, document what I personally contributed and seek specialist review when needed. I'm looking for junior roles and scoped technical work, not pretending to have senior credentials.
+**I'm an independent developer building practical experience and formal IT skills.** I use AI-assisted engineering, document my contributions and seek independent review where needed. I'm open to suitable junior technical roles, application-development collaborations and scoped technical work.
 
 ## 🔧 Want a network health snapshot?
 
