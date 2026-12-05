@@ -61,6 +61,11 @@ I am developing a local-first software ecosystem focused on practical network di
 
 My focus now is consolidating existing applications, measuring reliability and delivery costs, validating real-device behaviour, and turning prototypes into repeatable customer-facing outcomes. I use AI as an engineering tool; I prioritise reproducible tests, independent review and transparent limitations.
 
+### Current mobile engineering work
+
+I am also developing an optional Android assistant interface for DAN-OS and a consistent cross-platform visual theme (Midnight Circuit), including Android and desktop tooling. Development previews and reported automated tests exist; real-device assistant acceptance, signed distribution and some Android builds remain outstanding. This work complements the core reliability and commercial roadmap, rather than representing released products.
+
+
 ## Education and professional development
 
 - **Open Polytechnic — New Zealand Certificate in Information Technology (Level 5):** planned study period 21 December 2026–11 April 2027 (BIT501, BIT502, BIT503); study has not yet started and formal enrolment status is being confirmed.
