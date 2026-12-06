@@ -106,3 +106,8 @@ Some are experiments, not released products. See [verified runs, actual screensh
 <sub>Useful work > big claims. Auckland-based, open to suitable remote work and partnerships.</sub>
 
 </div>
+
+
+## Priority 1 — unified Cold Circuit security platform
+
+Current priority: authorised penetration testing and evidence-led remediation. My development work is consolidating DAN-OS, Cold Circuit, PocketScope and Net Intel into a unified security assessment workflow, with DAN Terminal as an operator interface. Integration and customer release are in development; no accreditation or completed customer assessment is implied.
