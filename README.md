@@ -49,6 +49,10 @@ For work samples, see [reproducible evidence and limitations](WORK_EVIDENCE.md).
 
 For project contributions, use the respective GitHub issues and include reproduction steps, version information and sanitised logs. Never attach credentials, real client identifiers or sensitive network information.
 
+### Contributions, collaboration and investment enquiries
+
+I'm open to contributors, technical partners and conversations with potential investors interested in local-first software and practical AI-assisted engineering. Please include the project or opportunity you're interested in; I can share the appropriate public evidence or discuss private projects under agreed access and confidentiality.
+
 **Contact:** [danjosephmunoz@gmail.com](mailto:danjosephmunoz@gmail.com)
 
 *Portfolio source and release status reviewed 25 December 2026. Development progress is not a claim of qualification, paid engagement or production readiness.*
