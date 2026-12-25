@@ -8,9 +8,13 @@
 
 Auckland, New Zealand
 
-[Work evidence](WORK_EVIDENCE.md) · [Project portfolio](https://github.com/damunozx123-debug/ventoy-fetch/blob/master/PROJECTS.md) · [Scoped technical services](https://github.com/damunozx123-debug/ventoy-fetch/blob/master/WORK_WITH_ME.md) · [Get in touch](mailto:danjosephmunoz@gmail.com?subject=GitHub%20opportunity)
+[DAN-OS public project hub](dan-os-public/README.md) · [Work evidence](WORK_EVIDENCE.md) · [Project portfolio](https://github.com/damunozx123-debug/ventoy-fetch/blob/master/PROJECTS.md) · [Scoped technical services](https://github.com/damunozx123-debug/ventoy-fetch/blob/master/WORK_WITH_ME.md) · [Get in touch](mailto:danjosephmunoz@gmail.com?subject=GitHub%20opportunity)
 
 </div>
+
+## DAN-OS collaboration hub
+
+[Explore the DAN-OS ecosystem, public evidence, roadmap, contribution guide, research proposal and investor overview](dan-os-public/README.md).
 
 ## What I'm building
 
