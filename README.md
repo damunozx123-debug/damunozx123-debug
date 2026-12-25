@@ -2,82 +2,61 @@
 
 ![DANIEL MUNOZ | Ice in Silicon banner](assets/ice-in-silicon/readme-banner.svg)
 
-# 👋 G'day, I'm Daniel.
+# Daniel Munoz
 
-### I turn frustrating tech problems into testable fixes.
+**Independent application developer · Linux & Android engineering · Networking and authorised security research**
 
-**Auckland, New Zealand 🇳🇿 · Linux · Android · Networking · Hardware · AI-assisted development**
+Auckland, New Zealand
 
-*Curious enough to experiment. Practical enough to check whether it actually works.*
-
-[![Hire Me](https://img.shields.io/badge/%F0%9F%92%BC_HIRE_ME-Junior_IT_%26_Technical_Roles-16a34a?style=for-the-badge)](mailto:danjosephmunoz@gmail.com?subject=IT%20work%20opportunity)
-[![Book a Fix](https://img.shields.io/badge/%F0%9F%94%A7_GET_TECH_HELP-Troubleshooting-dc3545?style=for-the-badge)](https://github.com/damunozx123-debug/ventoy-fetch/blob/master/WORK_WITH_ME.md)
-[![Try My Tools](https://img.shields.io/badge/%F0%9F%9A%80_TRY_MY_TOOLS-Projects_%26_Source-8b5cf6?style=for-the-badge)](https://github.com/damunozx123-debug/ventoy-fetch/blob/master/PROJECTS.md)
-
-[**Verified work samples (start here)**](WORK_EVIDENCE.md) · [**Services & rates**](https://github.com/damunozx123-debug/ventoy-fetch/blob/master/WORK_WITH_ME.md) · [**Project shelf**](https://github.com/damunozx123-debug/ventoy-fetch/blob/master/PROJECTS.md) · [**Email me**](mailto:danjosephmunoz@gmail.com?subject=GitHub%20opportunity)
+[DAN-OS public project hub](dan-os-public/README.md) · [Work evidence](WORK_EVIDENCE.md) · [Project portfolio](https://github.com/damunozx123-debug/ventoy-fetch/blob/master/PROJECTS.md) · [Scoped technical services](https://github.com/damunozx123-debug/ventoy-fetch/blob/master/WORK_WITH_ME.md) · [Get in touch](mailto:danjosephmunoz@gmail.com?subject=GitHub%20opportunity)
 
 </div>
 
----
+## DAN-OS collaboration hub
 
-## 🧰 Choose your adventure
+[Explore the DAN-OS ecosystem, public evidence, roadmap, contribution guide, research proposal and investor overview](dan-os-public/README.md).
 
-| 💼 **Hire a problem-solver** | 🔧 **Get a practical tech fix** | 🚀 **Explore a project** |
-| :--- | :--- | :--- |
-| Junior IT support, product support, technical QA and implementation. | Linux, Termux, Android and authorised connectivity troubleshooting. | Source, successful CI runs, captured screenshots, limitations and reproducible fixes. |
-| [**Talk about a role**](mailto:danjosephmunoz@gmail.com?subject=IT%20job%20opportunity) | [**View scoped offers**](https://github.com/damunozx123-debug/ventoy-fetch/blob/master/WORK_WITH_ME.md) | [**See proof of work**](WORK_EVIDENCE.md) |
+## What I'm building
 
-## 📎 Evidence first: projects you can inspect
+I develop local-first applications for Android, Linux, network diagnostics and AI-assisted engineering. My focus is practical software that solves a defined problem, works within explicit security boundaries, and can be tested and maintained. I use Kotlin/Jetpack Compose, Python, JavaScript, SQLite, GitHub Actions and local AI tooling.
 
-For employers, training providers and case managers: **[view specific commits, passing tests, APK evidence and realistic routes to income](WORK_EVIDENCE.md)**. This is documented AI-assisted technical work, **not a completed qualification or proof of paid customers**.
+### Public applications
 
-## Public projects — testers and contributors welcome
-
-| Project | What it does | Get involved |
+| Application | What is available | Start here |
 | --- | --- | --- |
-| [Ventoy Fetch](https://github.com/damunozx123-debug/ventoy-fetch) | MIT Python utility to download and verify recovery/OS ISOs from Android Termux or Linux. | [Try the setup](https://github.com/damunozx123-debug/ventoy-fetch#quick-start) · [Help test](https://github.com/damunozx123-debug/ventoy-fetch/issues/3) |
-| [Vehicle Forge X](https://github.com/damunozx123-debug/vehicle-forge-x) | MIT Android read-only OBD diagnostics and offline simulator. | [Beta APK](https://github.com/damunozx123-debug/vehicle-forge-x/releases/tag/v0.3.0-beta.3) · [Volunteer testing](https://github.com/damunozx123-debug/vehicle-forge-x/issues/20) |
-| [DAN Terminal](https://github.com/damunozx123-debug/dan-terminal) | Android terminal and device integration prototype; advanced features are on development branches. | [Build and usability review](https://github.com/damunozx123-debug/dan-terminal/issues/27) |
-| [AI Cost Sensitivity Calculator](https://github.com/damunozx123-debug/ai-certainty-calculator) | Offline hypothetical AI-spend scenarios, not a billing audit. | [Try the standalone HTML](https://github.com/damunozx123-debug/ai-certainty-calculator/blob/main/web/index.html) |
+| [DAN Terminal](https://github.com/damunozx123-debug/dan-terminal) | Buildable Android M0/M1 baseline for device integrations. More advanced terminal and SSH features are in review. | [Android CI](https://github.com/damunozx123-debug/dan-terminal/actions/workflows/android.yml) |
+| [Vehicle Forge](https://github.com/damunozx123-debug/vehicle-forge-x) | Read-only OBD-II Android diagnostics and offline simulator; source v0.3.1 is newer than the distributed beta. No real ECU coding or flashing. | [Beta download](https://github.com/damunozx123-debug/vehicle-forge-x/releases/tag/v0.3.0-beta.3) |
+| [Ventoy Fetch](https://github.com/damunozx123-debug/ventoy-fetch) | Python ISO download and integrity-reporting utility for Termux/Linux. Source v7.0.1, no APK needed. | [Install guide](https://github.com/damunozx123-debug/ventoy-fetch/blob/master/docs/INSTALL_TERMUX.md) |
+| [AI Cost Sensitivity Calculator](https://github.com/damunozx123-debug/ai-certainty-calculator) | Offline web calculator and Streamlit developer version for hypothetical AI infrastructure costs. | [Offline HTML](https://github.com/damunozx123-debug/ai-certainty-calculator/blob/main/web/index.html) |
 
-**Want to help?** Pick one linked issue and report a reproducible result. A small test, documentation correction or independent code review is valuable. No ongoing commitment required; please do not include private identifiers or credentials in reports.
+### Private development workbench
 
-### Private workbench
+- **DAN-OS:** local-first orchestration for application production, model routing, evidence memory, build/test automation and engineering maintenance.
+- **Cold Circuit / Net Intel / PocketScope:** authorised diagnostics, evidence collection and assessment/reporting workflows. Independent scope, approval and device acceptance gates are central to the design.
+- **GPU WattLab:** offline Android compute-cost and profitability scenario calculator.
+- **PatternX:** offline-first Android symbolic astrology and numerology reference app.
 
-DAN-OS (engineering orchestration), PocketScope/Net Intel (network diagnostics), GPU Efficiency Lab and PatternX are private development projects. Source access is not publicly available. Contact me about a specific collaboration; access and scope require separate review.
+These private projects are at different development and preview stages. This profile does not claim production deployment, accreditation, audited customer outcomes or paid revenue. Contact me to discuss a specifically scoped collaboration; repository access requires approval.
 
-[**Reproducible fixes, tests and limitations**](WORK_EVIDENCE.md)
+## How I work
 
-## 💡 What I'm actually good at
+- Inspect real source and runtime evidence before making claims.
+- Write maintainable implementations; use bounded AI assistance and test changes.
+- Separate automated validation, release artifacts and real-device acceptance.
+- Prefer local processing, minimal dependencies and explicit authorisation.
 
-`Problem discovery` → `Requirements` → `Prototype` → `Troubleshoot` → `Test failures` → `Explain results`
+I'm developing independent engineering skills and formal IT knowledge. I welcome junior IT, software QA, application-development and technical support opportunities, as well as constructive code reviews.
 
-I like the odd jobs: configuring Linux on unconventional hardware, making Android tools more useful, testing a network issue without jumping to conclusions, or turning a vague idea into a concrete experiment.
+## Work with me
 
-**I'm still developing my independent coding skills.** I use AI tools to help write and refine code, document what I personally contributed and seek specialist review when needed. I'm looking for junior roles and scoped technical work, not pretending to have senior credentials.
+For work samples, see [reproducible evidence and limitations](WORK_EVIDENCE.md). For scoped connectivity diagnostics or troubleshooting, see [services and rates](https://github.com/damunozx123-debug/ventoy-fetch/blob/master/WORK_WITH_ME.md). Scope, access, price and deliverables must be agreed before work begins.
 
-## 🔧 Want a network health snapshot?
+For project contributions, use the respective GitHub issues and include reproduction steps, version information and sanitised logs. Never attach credentials, real client identifiers or sensitive network information.
 
-An introductory **NZ$149 remote pilot** is proposed for eligible, owner-authorised connectivity checks. Deliverables, access, feasibility and price are confirmed before work begins. No penetration testing, automated changes or guaranteed diagnosis.
+### Contributions, collaboration and investment enquiries
 
-[**See exactly what's included**](https://github.com/damunozx123-debug/ventoy-fetch/blob/master/WORK_WITH_ME.md) · [**Ask about a pilot**](mailto:danjosephmunoz@gmail.com?subject=Network%20Health%20pilot)
+I'm open to contributors, technical partners and conversations with potential investors interested in local-first software and practical AI-assisted engineering. Please include the project or opportunity you're interested in; I can share the appropriate public evidence or discuss private projects under agreed access and confidentiality.
 
-## 🧪 On the workbench
+**Contact:** [danjosephmunoz@gmail.com](mailto:danjosephmunoz@gmail.com)
 
-`DAN-OS` • `OSINT Mesh` • `BMW OBD diagnostics` • `Android tooling` • `Linux automation`
-
-Some are experiments, not released products. See [verified runs, actual screenshots and known limitations](WORK_EVIDENCE.md). Automated tests do not imply customer deployments or earned revenue.
-
----
-
-<div align="center">
-
-### Got a role, a tricky bug, or a useful idea?
-
-[![Email Daniel](https://img.shields.io/badge/EMAIL_DANIEL-Let's_solve_something-C52743?style=for-the-badge)](mailto:danjosephmunoz@gmail.com?subject=GitHub%20work%20opportunity)
-
-⭐ **Ventoy Fetch helped?** [Star the public repository](https://github.com/damunozx123-debug/ventoy-fetch). It makes the project easier to find.
-
-<sub>Useful work > big claims. Auckland-based, open to suitable remote work and partnerships.</sub>
-
-</div>
+*Portfolio source and release status reviewed 25 December 2026. Development progress is not a claim of qualification, paid engagement or production readiness.*
